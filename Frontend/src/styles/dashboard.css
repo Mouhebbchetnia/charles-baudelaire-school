@@ -1,0 +1,102 @@
+/* ======================
+   DASHBOARD GLOBAL
+====================== */
+
+.dashboard {
+  padding: 30px;
+  background: #f4f6f8;
+  min-height: 100vh;
+}
+
+.dashboard h1 {
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* ======================
+   CARDS (ADMIN)
+====================== */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+.card p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* ======================
+   LAYOUT (TEACHER / PARENT)
+====================== */
+
+.layout {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.panel {
+  flex: 1;
+  min-width: 280px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.panel h3 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+/* ======================
+   BUTTONS
+====================== */
+
+.panel button {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 10px;
+  background: #1e40af;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.panel button:hover {
+  background: #1e3a8a;
+}
+
+/* ======================
+   GRADES
+====================== */
+
+.grade {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 4px solid #2563eb;
+}
